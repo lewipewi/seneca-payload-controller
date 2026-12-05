@@ -9,10 +9,6 @@ A 4-layer, 100 × 83 mm controller board for the foam spray system on a firefigh
 
 ---
 
-## Why I built this
-
-I built this to get Seneca's attention and to land a summer internship by showing directly what I can do. Seneca's spray system is the part of the Argo-1 that is truly their own design, so I designed the electronics I'd expect it to need, from public information, and documented every decision so it can be checked.
-
 ## How I used Claude
 
 I used Claude (Anthropic's AI assistant) throughout, as a research assistant, tutor and design reviewer:
