@@ -2,9 +2,9 @@
 
 A 4-layer, 100 × 83 mm controller board for the foam spray system on a firefighting drone, designed around Seneca's Argo-1. The board sits between the flight computer and the spray hardware. It holds spray pressure by commanding the main-pump ESC, meters foam concentrate with a stepper-driven peristaltic pump, and cuts the main pump in hardware if pressure runs away, even if the firmware is frozen.
 
-**Status:** schematic and layout complete; KiCad DRC passes with 0 errors and 0 unconnected pads. **Not fabricated or tested.** Seneca publishes no spec sheet, so every system-level number here is an assumption, labeled as such, with what changes if it's wrong.
+**Status:** schematic and layout complete; KiCad DRC passes with 0 errors and 0 unconnected pads. **Not fabricated or tested, project done as learning exercise.** Seneca publishes no spec sheet, so every system-level number here is an assumption, labeled as such, with what changes if it's wrong.
 
-**Disclaimer:** Independent design based on public information; not affiliated with or endorsed by Seneca
+**Disclaimer:** Independent design based on public information; not affiliated with or endorsed by Seneca. 
 
 ![Figure 1: 3D render of the board, top side](docs/img/render_top.png)
 *Figure 1. The finished board. Power input, bucks and stepper driver are on the right; the MCU is in the center; the analog front end and sensor connectors are on the left.*
