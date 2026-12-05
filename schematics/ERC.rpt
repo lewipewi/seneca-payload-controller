@@ -1,0 +1,96 @@
+ERC report (2026-12-04T20:22:35, Encoding UTF8)
+Report includes: Errors, Exclusions
+
+***** Sheet /
+
+***** Sheet /POWER_INPUT/
+
+***** Sheet /BUCK CONVERTERS/
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error (excluded)
+    @(5500 mils, 2550 mils): Symbol U1 Pin 8 [SW, Power input, Line]
+    Vendor (Ultra Librarian) symbol pin-type artifact, not a circuit error. Connections verified against the datasheet pinout.
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error (excluded)
+    @(5500 mils, 2650 mils): Symbol U1 Pin 7 [BST, Power input, Line]
+    Vendor (Ultra Librarian) symbol pin-type artifact, not a circuit error. Connections verified against the datasheet pinout.
+[pin_to_pin]: Pins of type Power output and Power output are connected
+    ; error (excluded)
+    @(5750 mils, 4900 mils): Symbol U2 Pin 9 [EPAD, Power output, Line]
+    @(6450 mils, 4150 mils): Symbol CR2 Pin 3 [3, Power output, Line]
+    Vendor (Ultra Librarian) symbol pin-type artifact, not a circuit error. Connections verified against the datasheet pinout.
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error (excluded)
+    @(5750 mils, 5000 mils): Symbol U2 Pin 8 [SW, Power input, Line]
+    Vendor (Ultra Librarian) symbol pin-type artifact, not a circuit error. Connections verified against the datasheet pinout.
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error (excluded)
+    @(5750 mils, 5100 mils): Symbol U2 Pin 7 [BST, Power input, Line]
+    Vendor (Ultra Librarian) symbol pin-type artifact, not a circuit error. Connections verified against the datasheet pinout.
+[pin_to_pin]: Pins of type Power output and Power output are connected
+    ; error (excluded)
+    @(3500 mils, 2450 mils): Symbol U1 Pin 1 [GND, Power output, Line]
+    @(5500 mils, 2450 mils): Symbol U1 Pin 9 [EPAD, Power output, Line]
+    Vendor (Ultra Librarian) symbol pin-type artifact, not a circuit error. Connections verified against the datasheet pinout.
+[pin_to_pin]: Pins of type Power output and Power output are connected
+    ; error (excluded)
+    @(3750 mils, 4900 mils): Symbol U2 Pin 1 [GND, Power output, Line]
+    @(5750 mils, 4900 mils): Symbol U2 Pin 9 [EPAD, Power output, Line]
+    Vendor (Ultra Librarian) symbol pin-type artifact, not a circuit error. Connections verified against the datasheet pinout.
+[pin_to_pin]: Pins of type Power output and Power output are connected
+    ; error (excluded)
+    @(5500 mils, 2450 mils): Symbol U1 Pin 9 [EPAD, Power output, Line]
+    @(5750 mils, 4900 mils): Symbol U2 Pin 9 [EPAD, Power output, Line]
+    Vendor (Ultra Librarian) symbol pin-type artifact, not a circuit error. Connections verified against the datasheet pinout.
+
+***** Sheet /LINEAR REGULATORS/
+
+***** Sheet /MCU/
+
+***** Sheet /PRESSURE AND SAFETY/
+[pin_to_pin]: Pins of type Power output and Power output are connected
+    ; error (excluded)
+    @(7400 mils, 5300 mils): Symbol U10 Pin 4 [GND, Power output, Line]
+    @(8100 mils, 5000 mils): Symbol U9 Pin 2 [GND, Power output, Line]
+    Vendor (Ultra Librarian) symbol pin-type artifact, not a circuit error. Connections verified against the datasheet pinout.
+[pin_to_pin]: Pins of type Power output and Power output are connected
+    ; error (excluded)
+    @(8100 mils, 5000 mils): Symbol U9 Pin 2 [GND, Power output, Line]
+    @(5750 mils, 4900 mils): Symbol U2 Pin 9 [EPAD, Power output, Line]
+    Vendor (Ultra Librarian) symbol pin-type artifact, not a circuit error. Connections verified against the datasheet pinout.
+
+***** Sheet /CAN/
+[pin_to_pin]: Pins of type Power output and Power output are connected
+    ; error (excluded)
+    @(6150 mils, 2050 mils): Symbol CR1 Pin 3 [3, Power output, Line]
+    @(6450 mils, 4150 mils): Symbol CR2 Pin 3 [3, Power output, Line]
+    Vendor (Ultra Librarian) symbol pin-type artifact, not a circuit error. Connections verified against the datasheet pinout.
+[pin_to_pin]: Pins of type Power output and Power output are connected
+    ; error (excluded)
+    @(6450 mils, 4150 mils): Symbol CR2 Pin 3 [3, Power output, Line]
+    @(4600 mils, 4750 mils): Symbol #FLG03 Pin 1 [Power output, Line]
+    Vendor (Ultra Librarian) symbol pin-type artifact, not a circuit error. Connections verified against the datasheet pinout.
+
+***** Sheet /AUX_INPUTS/
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error (excluded)
+    @(4650 mils, 2200 mils): Symbol U13 Pin 6 [OUT, Power input, Line]
+    Vendor (Ultra Librarian) symbol pin-type artifact, not a circuit error. Connections verified against the datasheet pinout.
+
+***** Sheet /STEPPER/
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error (excluded)
+    @(4600 mils, 1600 mils): Symbol U14 Pin 24 [DVDD, Power input, Line]
+    Vendor (Ultra Librarian) symbol pin-type artifact, not a circuit error. Connections verified against the datasheet pinout.
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error (excluded)
+    @(4600 mils, 1800 mils): Symbol U14 Pin 1 [VCP, Power input, Line]
+    Vendor (Ultra Librarian) symbol pin-type artifact, not a circuit error. Connections verified against the datasheet pinout.
+
+ ** ERC messages: 15  Errors 15  Warnings 0
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

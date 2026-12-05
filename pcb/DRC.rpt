@@ -1,0 +1,329 @@
+** Drc report for Seneca Board.kicad_pcb **
+** Created on 2026-12-04T20:14:44 **
+** Report includes: Errors, Warnings **
+
+** Found 78 DRC violations **
+[lib_footprint_mismatch]: Footprint 'TO-277A' does not match copy in library 'Package_TO_SOT_SMD'
+    Local override; warning
+    @(205.1000 mm, 121.2150 mm): Footprint D1
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(159.0200 mm, 104.8750 mm): Reference field of R45
+    @(158.9750 mm, 103.8500 mm): Reference field of C56
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(215.0250 mm, 143.2500 mm): Reference field of C61
+    @(215.6675 mm, 143.6654 mm): Segment of J10 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(215.6675 mm, 143.6654 mm): Segment of J10 on F.Silkscreen
+    @(215.0250 mm, 143.2500 mm): Reference field of C61
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(181.7500 mm, 124.3250 mm): Reference field of C10
+    @(181.5400 mm, 123.6137 mm): Segment of C9 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(180.6000 mm, 124.4250 mm): Reference field of C9
+    @(180.8100 mm, 123.6137 mm): Segment of C10 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(200.0000 mm, 125.4125 mm): Reference field of R15
+    @(199.0000 mm, 123.8000 mm): Reference field of C16
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(215.0250 mm, 143.2500 mm): Reference field of C61
+    @(216.5275 mm, 138.1246 mm): Footprint text of U14 (DRV8452DDWR)
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(213.2000 mm, 126.6000 mm): Reference field of C60
+    @(214.0113 mm, 125.3100 mm): Segment of C18 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(212.1175 mm, 126.0746 mm): Reference field of R48
+    @(214.0113 mm, 125.3100 mm): Segment of C18 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(212.1175 mm, 126.0746 mm): Reference field of R48
+    @(213.2000 mm, 126.6000 mm): Reference field of C60
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(221.0500 mm, 120.2500 mm): Segment of L2 on F.Silkscreen
+    @(208.4500 mm, 119.4650 mm): Reference field of D1
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(208.4500 mm, 120.2500 mm): Segment of L2 on F.Silkscreen
+    @(208.4500 mm, 119.4650 mm): Reference field of D1
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(149.4000 mm, 142.5000 mm): Circle of TP11 on F.Silkscreen
+    @(149.4500 mm, 141.1375 mm): Reference field of U7
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(146.0000 mm, 136.7000 mm): Circle of TP12 on F.Silkscreen
+    @(147.5000 mm, 135.0000 mm): Reference field of TP12
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(204.9500 mm, 107.6000 mm): Reference field of C12
+    @(205.8613 mm, 107.3600 mm): Segment of C12 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(151.8100 mm, 112.3150 mm): Segment of Y2 on F.Silkscreen
+    @(152.6000 mm, 112.7750 mm): Reference field of R19
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(159.0200 mm, 104.8750 mm): Reference field of R45
+    @(158.8750 mm, 106.0000 mm): Pad 1 [GND] of C56 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(208.0500 mm, 135.8500 mm): Reference field of U14
+    @(208.0500 mm, 135.8500 mm): Pad 45 [GND] of U14 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(181.7500 mm, 124.3250 mm): Reference field of C10
+    @(182.9000 mm, 125.8000 mm): Pad 2 [GND] of C9 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(181.7500 mm, 124.3250 mm): Reference field of C10
+    @(182.9000 mm, 122.8500 mm): Pad 1 [+5V] of C9 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(180.6000 mm, 124.4250 mm): Reference field of C9
+    @(179.4500 mm, 125.8000 mm): Pad 2 [GND] of C10 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(216.5275 mm, 138.1246 mm): Footprint text of U14 (DRV8452DDWR)
+    @(216.1000 mm, 141.6500 mm): Pad 2 [GND] of C61 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(212.1175 mm, 126.0746 mm): Reference field of R48
+    @(211.8250 mm, 123.9500 mm): Pad 2 [GND] of C18 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(200.4500 mm, 120.5750 mm): Reference field of R14
+    @(200.4500 mm, 120.0875 mm): Pad 2 [Net-(C16-Pad2)] of R15 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(149.4500 mm, 141.1375 mm): Reference field of U7
+    @(149.4000 mm, 142.5000 mm): Pad 1 [/PRESSURE AND SAFETY/PRESS_BUF] of TP11 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(126.1250 mm, 122.2300 mm): Reference field of C22
+    @(126.3000 mm, 122.7000 mm): Pad 3 [Net-(U4-EN)] of U4 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(126.1250 mm, 122.2300 mm): Reference field of C22
+    @(127.2500 mm, 122.7000 mm): Pad 2 [GND] of U4 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(147.5000 mm, 135.0000 mm): Reference field of TP12
+    @(146.0000 mm, 136.7000 mm): Pad 1 [Net-(U7-IN+)] of TP12 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(190.2000 mm, 106.5500 mm): Reference field of C4
+    @(190.2000 mm, 105.0750 mm): Pad 2 [VBAT_PROT] of C4 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(200.3500 mm, 106.0000 mm): Reference field of C11
+    @(198.8750 mm, 106.0000 mm): Pad 1 [GND] of C11 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(200.3500 mm, 106.0000 mm): Reference field of C11
+    @(201.8250 mm, 106.0000 mm): Pad 2 [VBAT_PROT] of C11 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(183.8242 mm, 103.3050 mm): Reference field of U1
+    @(183.8242 mm, 103.3050 mm): Pad 9 [GND] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(202.0450 mm, 112.0259 mm): Reference field of U2
+    @(202.0450 mm, 112.0259 mm): Pad 9 [GND] of U2 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(176.7750 mm, 102.1500 mm): Reference field of C8
+    @(177.4750 mm, 102.4000 mm): Pad 1 [+3V3] of R7 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(204.9500 mm, 107.6000 mm): Reference field of C12
+    @(203.6750 mm, 106.0000 mm): Pad 2 [VBAT_PROT] of C12 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(203.7005 mm, 89.5000 mm): Reference field of Q1
+    @(204.7050 mm, 89.5000 mm): Pad 5 [Net-(Q1-D)] of Q1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(199.1500 mm, 91.4875 mm): Reference field of D3
+    @(200.0937 mm, 91.4050 mm): Pad 4 [Net-(D3-A)] of Q1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(204.9500 mm, 107.6000 mm): Reference field of C12
+    @(206.6250 mm, 106.0000 mm): Pad 1 [GND] of C12 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(152.6000 mm, 112.7750 mm): Reference field of R19
+    @(150.9500 mm, 113.2750 mm): Pad 4 [GND] of Y2 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.1000 mm, 114.3750 mm): Reference field of Y2
+    @(150.9500 mm, 115.4750 mm): Pad 3 [Net-(C37-Pad1)] of Y2 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.1000 mm, 114.3750 mm): Reference field of Y2
+    @(149.2500 mm, 115.4750 mm): Pad 2 [GND] of Y2 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.1000 mm, 114.3750 mm): Reference field of Y2
+    @(149.2500 mm, 113.2750 mm): Pad 1 [Net-(U5A-PF0-OSC_IN)] of Y2 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.1000 mm, 114.3750 mm): Reference field of Y2
+    @(150.9500 mm, 113.2750 mm): Pad 4 [GND] of Y2 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(143.3950 mm, 127.8750 mm): Reference field of C42
+    @(142.5750 mm, 129.1650 mm): Pad 7 [/PRESSURE AND SAFETY/V5BUF] of U6 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(143.3950 mm, 127.8750 mm): Reference field of C42
+    @(142.5750 mm, 127.8950 mm): Pad 8 [+3V3A] of U6 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(155.5750 mm, 122.0000 mm): Reference field of C28
+    @(154.3250 mm, 121.8750 mm): Pad 1 [GND] of C28 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(155.5750 mm, 122.0000 mm): Reference field of C28
+    @(156.6500 mm, 120.9000 mm): Pad 17 [/MCU/PRESSURE] of U5 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.0856 mm)
+    Rule: Pad to Silkscreen; warning
+    @(201.3825 mm, 141.0531 mm): Circle of U14 on F.Silkscreen
+    @(201.7175 mm, 141.7246 mm): Pad 2 [+24V] of C58 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1393 mm)
+    Rule: Pad to Silkscreen; warning
+    @(180.6000 mm, 124.4250 mm): Reference field of C9
+    @(179.4500 mm, 122.8500 mm): Pad 1 [+5V] of C10 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1400 mm)
+    Rule: Pad to Silkscreen; warning
+    @(219.9000 mm, 130.0000 mm): Circle of TP4 on F.Silkscreen
+    @(219.9000 mm, 130.0000 mm): Pad 1 [+24V] of TP4 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.0805 mm)
+    Rule: Pad to Silkscreen; warning
+    @(199.0000 mm, 123.8000 mm): Reference field of C16
+    @(200.4500 mm, 123.0125 mm): Pad 1 [Net-(D1-K)] of R15 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1400 mm)
+    Rule: Pad to Silkscreen; warning
+    @(186.8000 mm, 123.7500 mm): Circle of TP3 on F.Silkscreen
+    @(186.8000 mm, 123.7500 mm): Pad 1 [+5V] of TP3 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1400 mm)
+    Rule: Pad to Silkscreen; warning
+    @(165.1000 mm, 141.8000 mm): Circle of TP14 on F.Silkscreen
+    @(165.1000 mm, 141.8000 mm): Pad 1 [/MCU/LATCH_OK] of TP14 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1400 mm)
+    Rule: Pad to Silkscreen; warning
+    @(149.4000 mm, 142.5000 mm): Circle of TP11 on F.Silkscreen
+    @(149.4000 mm, 142.5000 mm): Pad 1 [/PRESSURE AND SAFETY/PRESS_BUF] of TP11 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1351 mm)
+    Rule: Pad to Silkscreen; warning
+    @(147.6600 mm, 141.0000 mm): Reference field of R36
+    @(148.6000 mm, 139.4750 mm): Pad 4 [/PRESSURE AND SAFETY/PRESS_BUF] of U7 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1400 mm)
+    Rule: Pad to Silkscreen; warning
+    @(146.0000 mm, 136.7000 mm): Circle of TP12 on F.Silkscreen
+    @(146.0000 mm, 136.7000 mm): Pad 1 [Net-(U7-IN+)] of TP12 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1400 mm)
+    Rule: Pad to Silkscreen; warning
+    @(136.6500 mm, 144.1000 mm): Circle of TP7 on F.Silkscreen
+    @(136.6500 mm, 144.1000 mm): Pad 1 [+5V_SENSE] of TP7 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1400 mm)
+    Rule: Pad to Silkscreen; warning
+    @(153.7000 mm, 130.7000 mm): Circle of TP13 on F.Silkscreen
+    @(153.7000 mm, 130.7000 mm): Pad 1 [/PRESSURE AND SAFETY/nOVERPRESS] of TP13 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1345 mm)
+    Rule: Pad to Silkscreen; warning
+    @(190.2000 mm, 106.5500 mm): Reference field of C4
+    @(190.2000 mm, 108.0250 mm): Pad 1 [GND] of C4 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1345 mm)
+    Rule: Pad to Silkscreen; warning
+    @(193.6500 mm, 101.6250 mm): Reference field of C5
+    @(193.6500 mm, 103.1000 mm): Pad 2 [VBAT_PROT] of C5 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.0869 mm)
+    Rule: Pad to Silkscreen; warning
+    @(193.6500 mm, 101.6250 mm): Reference field of C5
+    @(193.6500 mm, 100.1500 mm): Pad 1 [GND] of C5 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1345 mm)
+    Rule: Pad to Silkscreen; warning
+    @(190.2500 mm, 101.6500 mm): Reference field of C3
+    @(190.2500 mm, 103.1250 mm): Pad 2 [VBAT_PROT] of C3 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1345 mm)
+    Rule: Pad to Silkscreen; warning
+    @(190.2500 mm, 101.6500 mm): Reference field of C3
+    @(190.2500 mm, 100.1750 mm): Pad 1 [GND] of C3 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1400 mm)
+    Rule: Pad to Silkscreen; warning
+    @(191.3500 mm, 111.6500 mm): Circle of TP15 on F.Silkscreen
+    @(191.3500 mm, 111.6500 mm): Pad 1 [/MCU/nFAULT] of TP15 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1400 mm)
+    Rule: Pad to Silkscreen; warning
+    @(188.0050 mm, 91.7500 mm): Circle of TP2 on F.Silkscreen
+    @(188.0050 mm, 91.7500 mm): Pad 1 [VBAT_PROT] of TP2 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1400 mm)
+    Rule: Pad to Silkscreen; warning
+    @(202.4550 mm, 82.5000 mm): Circle of TP10 on F.Silkscreen
+    @(202.4550 mm, 82.5000 mm): Pad 1 [GND] of TP10 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1400 mm)
+    Rule: Pad to Silkscreen; warning
+    @(137.3500 mm, 111.5000 mm): Circle of TP9 on F.Silkscreen
+    @(137.3500 mm, 111.5000 mm): Pad 1 [GND] of TP9 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1400 mm)
+    Rule: Pad to Silkscreen; warning
+    @(142.1000 mm, 116.5500 mm): Circle of TP5 on F.Silkscreen
+    @(142.1000 mm, 116.5500 mm): Pad 1 [+3V3] of TP5 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.0607 mm)
+    Rule: Pad to Silkscreen; warning
+    @(152.6000 mm, 112.7750 mm): Reference field of R19
+    @(154.7250 mm, 112.9750 mm): Pad 4 [unconnected-(U5A-PC15-OSC32_OUT-Pad4)] of U5 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1495 mm)
+    Rule: Pad to Silkscreen; warning
+    @(152.6000 mm, 112.7750 mm): Reference field of R19
+    @(154.7250 mm, 112.4750 mm): Pad 3 [unconnected-(U5A-PC14-OSC32_IN-Pad3)] of U5 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1400 mm)
+    Rule: Pad to Silkscreen; warning
+    @(149.9000 mm, 104.1750 mm): Circle of TP1 on F.Silkscreen
+    @(149.9000 mm, 104.1750 mm): Pad 1 [Net-(U5A-PB8-BOOT0)] of TP1 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1452 mm)
+    Rule: Pad to Silkscreen; warning
+    @(154.1000 mm, 107.9250 mm): Reference field of C33
+    @(155.2500 mm, 109.0500 mm): Pad 2 [+3V3] of C33 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1400 mm)
+    Rule: Pad to Silkscreen; warning
+    @(131.6000 mm, 126.0500 mm): Circle of TP6 on F.Silkscreen
+    @(131.6000 mm, 126.0500 mm): Pad 1 [+3V3A] of TP6 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1357 mm)
+    Rule: Pad to Silkscreen; warning
+    @(155.5750 mm, 122.0000 mm): Reference field of C28
+    @(157.1500 mm, 120.9000 mm): Pad 18 [/MCU/+5V_SENSE_DIV] of U5 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1400 mm)
+    Rule: Pad to Silkscreen; warning
+    @(159.6000 mm, 148.9000 mm): Circle of TP16 on F.Silkscreen
+    @(159.6000 mm, 148.9000 mm): Pad 1 [Net-(D8-K)] of TP16 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1182 mm)
+    Rule: Pad to Silkscreen; warning
+    @(162.8800 mm, 143.7900 mm): Polygon of U9 on F.Silkscreen
+    @(163.3750 mm, 144.6000 mm): Pad 1 [/MCU/EN_REQUEST] of R35 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1500 mm; actual 0.1400 mm)
+    Rule: Pad to Silkscreen; warning
+    @(178.9350 mm, 148.7750 mm): Circle of TP8 on F.Silkscreen
+    @(178.9350 mm, 148.7750 mm): Pad 1 [GND] of TP8 on F.Cu
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

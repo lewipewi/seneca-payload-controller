@@ -1,0 +1,22 @@
+# KiCad backups, history and per-user state
+*.kicad_prl
+*-backups/
+.history/
+.history_old/
+~*.lck
+*.lck
+fp-info-cache
+_autosave-*
+*.bak
+*.kicad_pcb-bak
+*.kicad_sch-bak
+
+# Generated outputs (regenerate from the project)
+*.net
+gerbers/
+*.zip
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
